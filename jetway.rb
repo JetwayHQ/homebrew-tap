@@ -5,20 +5,20 @@
 class Jetway < Formula
   desc "Command-line client for Jetway"
   homepage "https://jetway.cloud"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/JetwayHQ/cli/releases/download/v0.3.0/jetway_0.3.0_darwin_amd64.tar.gz"
-      sha256 "e7ce78506b166d1087f8ac1be1b2e37096fa2b3f710869fddacb1923ef73985d"
+      url "https://github.com/JetwayHQ/cli/releases/download/v0.4.0/jetway_0.4.0_darwin_amd64.tar.gz"
+      sha256 "255c0c8576f0a7a156e90b59c9ac563f2de3763adb5211991d814d88d1c70d12"
 
       define_method(:install) do
         bin.install "jetway"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/JetwayHQ/cli/releases/download/v0.3.0/jetway_0.3.0_darwin_arm64.tar.gz"
-      sha256 "5d37ea2f4d45e8a54696f9a88cdc8ed7e1c8e75ca2b48d9c64338b3ec1d7f9ba"
+      url "https://github.com/JetwayHQ/cli/releases/download/v0.4.0/jetway_0.4.0_darwin_arm64.tar.gz"
+      sha256 "c508a909af77bacb7b8a116c7670ca9322d606926c6626f504cd1d93d8304ea9"
 
       define_method(:install) do
         bin.install "jetway"
@@ -28,15 +28,15 @@ class Jetway < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JetwayHQ/cli/releases/download/v0.3.0/jetway_0.3.0_linux_amd64.tar.gz"
-      sha256 "576270dfc32726980858e075bdfbee1a59d90af0cfedebb3c866cfcf3e79a114"
+      url "https://github.com/JetwayHQ/cli/releases/download/v0.4.0/jetway_0.4.0_linux_amd64.tar.gz"
+      sha256 "e2f73b48ffd1329688789d570ce232856266895dcf32d5577f8cdefc231558aa"
       define_method(:install) do
         bin.install "jetway"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JetwayHQ/cli/releases/download/v0.3.0/jetway_0.3.0_linux_arm64.tar.gz"
-      sha256 "12a3a5b306b3b7fe75855401f28af64fcc1aa3ae912d0a307d6c81d3c3232b17"
+      url "https://github.com/JetwayHQ/cli/releases/download/v0.4.0/jetway_0.4.0_linux_arm64.tar.gz"
+      sha256 "4c938e5e0c9b8e6d2edafd709c4389fba0aca5849ec9412d9dec0890071e3aed"
       define_method(:install) do
         bin.install "jetway"
       end
